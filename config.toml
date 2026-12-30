@@ -1,0 +1,58 @@
+# Puckpilot settings. Changes apply within a second of saving.
+
+[buttons]              # the two buttons on the SpaceMouse
+0 = "toggle"           # Puckpilot on / off
+1 = "street"           # map controls <-> Street View controls
+
+[defaults]
+deadzone = 0.08        # share of the travel that is ignored
+curve = 1.6            # above 1: gentle start, fast at full deflection
+coast = 0.3            # seconds that scrolling runs on; 0 = stop at once
+
+# Movements: slide_x slide_y lift tilt_x tilt_y twist
+# Functions: scroll_x scroll_y zoom rotate pan_x pan_y orbit_x orbit_y
+#            look_x look_y walk none      (put "-" in front to reverse one)
+
+[profiles.glide]       # like a trackpad, for ordinary apps
+scroll_speed = 25      # wheel notches per second at full deflection
+zoom_speed = 1.5
+rotate_speed = 90      # degrees per second
+zoom_with = "pinch"
+moves = { slide_x = "scroll_x", tilt_x = "scroll_x", slide_y = "scroll_y", tilt_y = "scroll_y", lift = "-zoom", twist = "rotate" }
+
+[profiles.map]         # Google Maps
+pan_speed = 900        # pixels per second at full deflection
+orbit_speed = 750
+orbit_keys = ["ctrl"]  # keys held while dragging to rotate and tilt
+zoom_speed = 2.0
+zoom_with = "lift"      # straight up and down; needs puckpilot-maps.user.js in the browser
+moves = { slide_x = "pan_x", slide_y = "pan_y", lift = "-zoom", twist = "-orbit_x", tilt_y = "orbit_y" }
+
+[profiles.earth]       # Google Earth in the browser
+pan_speed = 900
+orbit_speed = 750
+orbit_keys = ["shift"]
+zoom_speed = 2.0
+zoom_with = "wheel"
+moves = { slide_x = "pan_x", slide_y = "pan_y", lift = "-zoom", twist = "-orbit_x", tilt_y = "orbit_y" }
+
+[profiles.street]      # Street View, chosen with the right button
+look_speed = 1750
+walk_seconds = [1.2, 0.4]   # time between steps: slight push, full push
+zoom_speed = 1.5
+zoom_with = "wheel"
+moves = { slide_y = "walk", twist = "look_x", tilt_y = "-look_y", lift = "-zoom" }
+
+# The first rule that matches the active window wins. Windows without a match
+# are left alone. "app" and "title" are regular expressions; case is ignored.
+[[windows]]
+title = "Google Maps"
+profile = "map"
+
+[[windows]]
+title = "Google Earth"
+profile = "earth"
+
+[[windows]]
+app = "zen|chromium|firefox|dolphin|okular|gwenview"
+profile = "glide"
