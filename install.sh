@@ -1,4 +1,6 @@
 #!/bin/sh
+# Copyright (C) 2026 raba
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Installs Puckpilot for the current user; no root needed. "./install.sh remove" undoes it.
 set -eu
 here=$(cd "$(dirname "$0")" && pwd)

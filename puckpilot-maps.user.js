@@ -2,6 +2,7 @@
 // @name         Puckpilot: straight up and down in Google Maps
 // @namespace    puckpilot
 // @version      1.0
+// @license      GPL-3.0-or-later
 // @description  Makes Puckpilot's lift (Ctrl + wheel) change the height instead of moving along the line of sight.
 // @match        https://www.google.com/maps*
 // @match        https://www.google.de/maps*
@@ -9,6 +10,9 @@
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
+
+// Copyright (C) 2026 raba
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 // Maps zooms towards the ground under the pointer. For a vertical move that has to be the point
 // right below the camera. In a tilted view it lies below the visible picture, so the wheel event

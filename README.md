@@ -47,3 +47,8 @@ send them. `python3 puckpilot.py monitor` shows what the cap reports.
 
     python3 -m unittest tests/test_puckpilot.py   # logic
     python3 tests/libinput_check.py               # what the desktop makes of the virtual devices
+
+## Licence
+
+Copyright (C) 2026 raba. Free software under the GNU General Public License, version 3 or (at your
+option) any later version. See [LICENSE](LICENSE).

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 raba
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Puckpilot: use a 3Dconnexion SpaceMouse in apps that do not support it.
 
 Reads the cap through spacenavd and produces ordinary input through /dev/uinput:
