@@ -48,6 +48,13 @@ send them. `python3 puckpilot.py monitor` shows what the cap reports.
     python3 -m unittest tests/test_puckpilot.py   # logic
     python3 tests/libinput_check.py               # what the desktop makes of the virtual devices
 
+## Credits
+
+Inspired by [Space Glider](https://apps.metaebene.me/en/space-glider) by Tim Pritlove (Metaebene),
+which makes a SpaceMouse scroll, zoom and rotate like a trackpad on macOS. If you use a Mac, get
+that one. Puckpilot is an independent project for Linux, written from scratch after the public
+description of Space Glider; it shares no code with it and is not affiliated with Metaebene.
+
 ## Licence
 
 Copyright (C) 2026 raba. Free software under the GNU General Public License, version 3 or (at your

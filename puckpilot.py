@@ -6,6 +6,9 @@
 Reads the cap through spacenavd and produces ordinary input through /dev/uinput:
 smooth scrolling and trackpad pinches ("glide"), or drags, wheel and arrow keys
 ("map" and "street"). It only acts in windows that match a rule in the settings.
+
+Inspired by Space Glider for macOS by Tim Pritlove (Metaebene):
+https://apps.metaebene.me/en/space-glider
 """
 import argparse
 import glob
